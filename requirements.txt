@@ -1,0 +1,7 @@
+tkinter
+sqlite3
+reportlab
+openpyxl
+datetime
+os
+sys
